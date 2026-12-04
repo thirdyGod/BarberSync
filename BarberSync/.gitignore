@@ -1,0 +1,86 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+.yarn-integrity
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Production and build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.vercel/
+.netlify/
+coverage/
+.cache/
+.parcel-cache/
+.turbo/
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# Testing artifacts
+.nyc_output/
+playwright-report/
+test-results/
+blob-report/
+
+# Temporary files
+.tmp/
+tmp/
+.temp/
+*.tmp
+*.temp
+
+# Editor and IDE files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.iml
+*.suo
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# TypeScript build metadata
+*.tsbuildinfo
+
+# Local tooling and deployment state
+*.local.json
+.firebase/
+.gcloud/
+
+# Generated assets and reports
+*.generated.*
+report/
+reports/
